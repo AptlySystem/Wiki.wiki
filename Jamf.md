@@ -5,7 +5,7 @@ When enrolling a device there are 3 options.
 >Ask user to allow remote access through zoom <br/>
 >Open spotlight and search for terminal <br/>
 >Enter command below into terminal: <br/>
->sudo profiles renew -type enrollment <br/>
+>*sudo profiles renew -type enrollment* <br/>
 >Click the push notification in the top right corner <br/>
 >This should bring up system preferences, if not select it manually. <br/>
 >Press allow downloads if necessary. 
